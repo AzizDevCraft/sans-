@@ -3,6 +3,9 @@ import type { ShopCategory } from "@/data/catalog/shop"
 /** Sentinel `activeSlug` pour la pill "Tous" (liste fusionnée, pas une vraie catégorie). */
 export const ALL_FILTER_SLUG = "all"
 
+/** Route du catalogue : seule URL dont le paramètre `category` pilote le filtre. */
+export const CATALOG_PATH = "/boutique"
+
 export interface FilterCategoryOption extends Pick<ShopCategory, "slug" | "name"> {
   count: number
 }

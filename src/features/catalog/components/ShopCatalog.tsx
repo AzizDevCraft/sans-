@@ -4,7 +4,7 @@ import { Suspense, useLayoutEffect, useState, type ReactNode } from "react"
 
 import { CategoryScrollSync } from "./CategoryScrollSync"
 import { FilterSection } from "./FilterSection"
-import { ALL_FILTER_SLUG, type FilterCategoryOption } from "../lib/filter"
+import { ALL_FILTER_SLUG, CATALOG_PATH, type FilterCategoryOption } from "../lib/filter"
 
 interface ShopCatalogProps {
   categories: FilterCategoryOption[]
@@ -33,7 +33,9 @@ export function ShopCatalog({ categories, totalCount, sections }: ShopCatalogPro
     window.history.pushState(
       null,
       "",
-      slug === ALL_FILTER_SLUG ? "/boutique" : `/boutique?${new URLSearchParams({ category: slug })}`,
+      slug === ALL_FILTER_SLUG
+        ? CATALOG_PATH
+        : `${CATALOG_PATH}?${new URLSearchParams({ category: slug })}`,
     )
   }
 

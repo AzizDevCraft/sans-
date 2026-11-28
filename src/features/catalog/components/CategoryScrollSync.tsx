@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react"
-import { useSearchParams } from "next/navigation"
+import { usePathname, useSearchParams } from "next/navigation"
 
-import { ALL_FILTER_SLUG } from "../lib/filter"
+import { ALL_FILTER_SLUG, CATALOG_PATH } from "../lib/filter"
 
 interface CategoryScrollSyncProps {
   /** Slug demandé, tel qu'appliqué localement (peut être inconnu). */
@@ -21,6 +21,7 @@ export function CategoryScrollSync({
   onCategoryChange,
 }: CategoryScrollSyncProps) {
   const categoryParam = useSearchParams().get("category")
+  const isCatalogUrl = usePathname() === CATALOG_PATH
   const appliedSlugRef = useRef(requestedSlug)
   const pendingScrollRef = useRef<string | null>(null)
 
@@ -30,6 +31,7 @@ export function CategoryScrollSync({
   }, [requestedSlug])
 
   useEffect(() => {
+    if (!isCatalogUrl) return
     const target = categoryParam ?? ALL_FILTER_SLUG
     // Déjà appliqué : l'URL vient d'un clic local.
     if (target === appliedSlugRef.current) return
@@ -37,7 +39,7 @@ export function CategoryScrollSync({
     appliedSlugRef.current = target
     pendingScrollRef.current = target === ALL_FILTER_SLUG ? null : target
     onCategoryChange(target)
-  }, [categoryParam, onCategoryChange])
+  }, [isCatalogUrl, categoryParam, onCategoryChange])
 
   // Effet séparé : le scroll doit s'exécuter après le commit du filtre.
   useEffect(() => {
