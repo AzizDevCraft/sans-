@@ -7,14 +7,14 @@ export const benefits: benefSeed[] = [
   {
     benef: "Énergie rapide et durable",
     productsBySlug: [
-      "power pops"
+      "power-pops"
     ]
   },
   {
     benef: "Riche en protéines",
     productsBySlug: [
-      "power pops",
-      "good mouse",
+      "power-pops",
+      "good-mousse",
       "fudgy",
       "chickly",
       "tunny"
@@ -23,7 +23,7 @@ export const benefits: benefSeed[] = [
   {
     benef: "Contrôle de l'appétit",
     productsBySlug: [
-      "power pops"
+      "power-pops"
     ]
   },
   {
@@ -36,7 +36,7 @@ export const benefits: benefSeed[] = [
     benef: "Sans sucre ajouté",
     productsBySlug: [
       "doughies",
-      "good mouse"
+      "good-mousse"
     ]
   },
   {
@@ -48,7 +48,7 @@ export const benefits: benefSeed[] = [
   {
     benef: "Enérgie durable",
     productsBySlug: [
-      "good mouse"
+      "good-mousse"
     ]
   },
   {
@@ -126,22 +126,22 @@ export const benefits: benefSeed[] = [
   {
     benef: "énergie instantané",
     productsBySlug: [
-      "gingy shot carotte",
-      "gingy shot lemon"
+      "gingy-shot-carotte",
+      "gingy-shot-lemon"
     ]
   },
   {
     benef: "Boost immunitaire",
     productsBySlug: [
-      "gingy shot carotte",
-      "gingy shot lemon"
+      "gingy-shot-carotte",
+      "gingy-shot-lemon"
     ]
   },
   {
     benef: "facilite la digestion",
     productsBySlug: [
-      "gingy shot carotte",
-      "gingy shot lemon"
+      "gingy-shot-carotte",
+      "gingy-shot-lemon"
     ]
   }
 ]

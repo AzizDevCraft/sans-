@@ -44,7 +44,7 @@ export const ingredients: ingredientSeed[] = [
     productsBySlug: [
       "power-pops",
       "doughies",
-      "good-mouse"
+      "good-mousse"
     ]
   },
   {
@@ -64,20 +64,20 @@ export const ingredients: ingredientSeed[] = [
   {
     name: "oeufs",
     productsBySlug: [
-      "good-mouse"
+      "good-mousse"
     ]
   },
   {
     name: "lait",
     productsBySlug: [
-      "good-mouse",
+      "good-mousse",
       "fudgy"
     ]
   },
   {
     name: "chocolat noir 72%",
     productsBySlug: [
-      "good-mouse",
+      "good-mousse",
       "fudgy"
     ]
   },
