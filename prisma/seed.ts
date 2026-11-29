@@ -73,6 +73,7 @@ async function main() {
     const data: Prisma.ProductCreateInput = {
       name: p.name,
       title: p.title,
+      description: p.description,
       slug: p.slug,
       calories: p.calories,
       proteins: p.proteins,
