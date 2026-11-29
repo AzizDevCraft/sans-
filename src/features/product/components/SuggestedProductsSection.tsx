@@ -16,7 +16,7 @@ export default function SuggestedProductsSection({
   return (
     <section className="flex flex-col gap-4 xl:gap-6">
       <RuleHeading title="Vous aimez aussi" className="px-5 md:px-0" />
-      <ul className="flex gap-4 overflow-x-auto pb-6 pl-5 md:overflow-visible md:pl-0 xl:gap-6">
+      <ul className="flex gap-4 overflow-x-auto px-5 pb-6 md:overflow-visible md:px-0 xl:gap-6">
         {products.map((product) => (
           <li
             key={product.slug}

@@ -24,13 +24,13 @@ export default function SuggestedProductCard({
           sizes="(min-width: 1280px) 264px, (min-width: 744px) 180px, 160px"
           className="size-full object-cover"
         />
-        <span className="absolute top-3.5 right-3.5 inline-flex items-center rounded-full bg-muted px-2 text-xs leading-4.5 font-medium text-foreground xl:text-base xl:leading-6.4">
+        <span className="absolute top-3.5 right-3.5 inline-flex items-center rounded-full bg-muted px-2 py-0.5 text-xs font-medium text-foreground xl:text-base">
           {formatPrice(price, unitCount)}
         </span>
       </div>
 
-      <div className="flex h-32 flex-col justify-between gap-6 rounded-b-xl bg-background p-3 shadow-base">
-        <h3 className="line-clamp-2 text-xs leading-3.75 font-medium text-foreground xl:text-base xl:leading-6.4 xl:font-semibold">
+      <div className="flex h-32 flex-col justify-between gap-6 rounded-b-xl bg-background p-3 shadow-base xl:h-36">
+        <h3 className="line-clamp-2 text-xs font-medium text-foreground xl:text-base">
           {title}
         </h3>
         <Button
