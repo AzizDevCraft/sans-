@@ -9,6 +9,7 @@ type CategorySeed = {
 type ProductSeed = {
   name: string
   title: string
+  description: string
   categorie: string
   calories: number | null
   proteins: number
@@ -47,6 +48,8 @@ export const products: ProductSeed[] = [
   {
     name: "power pops",
     title: "Power pops - Brownies Balls Protéinées",
+    description:
+      "Bouchées brownie protéinées, prêtes à grignoter partout. Préparé chaque jour à Tunis avec de vrais ingrédients, sans additifs ni sucres ajoutés.",
     categorie: "snacks",
     calories: 40,
     proteins: 4,
@@ -58,6 +61,8 @@ export const products: ProductSeed[] = [
   {
     name: "doughies",
     title: "Doughies - Cookie Dough Balls",
+    description:
+      "Bouchées façon pâte à cookie, protéinées et fondantes, parfaites avant ou après le sport. Préparées chaque jour à Tunis, sans additifs ni sucres ajoutés.",
     categorie: "snacks",
     calories: 40,
     proteins: 3,
@@ -69,6 +74,8 @@ export const products: ProductSeed[] = [
   {
     name: "good mouse",
     title: "Good Mouse - mousse au chocholat protéiné",
+    description:
+      "Mousse au chocolat noir protéinée, légère et onctueuse, pour un dessert gourmand sans excès. Préparée chaque jour à Tunis, sans additifs ni sucres ajoutés.",
     categorie: "snacks",
     calories: 150,
     proteins: 12,
@@ -80,6 +87,8 @@ export const products: ProductSeed[] = [
   {
     name: "crunchies",
     title: "Crunchies - Protéine Bar",
+    description:
+      "Barre croquante aux graines et au miel bio, idéale pour tenir jusqu'au prochain repas. Préparée chaque jour à Tunis avec de vrais ingrédients, sans additifs.",
     categorie: "snacks",
     calories: 50,
     proteins: 3,
@@ -91,6 +100,8 @@ export const products: ProductSeed[] = [
   {
     name: "fudgy",
     title: "Fudgy - Brownies Protéiné",
+    description:
+      "Brownie protéiné au chocolat noir, fondant à cœur, pour se faire plaisir sans culpabiliser. Préparé chaque jour à Tunis avec de vrais ingrédients, sans additifs.",
     categorie: "snacks",
     calories: 160,
     proteins: 7,
@@ -102,6 +113,8 @@ export const products: ProductSeed[] = [
   {
     name: "chickly",
     title: "Chickly - Bowl Poulet & Boulgour",
+    description:
+      "Bowl complet au poulet grillé, boulgour et légumes croquants, pensé pour le déjeuner. Préparé chaque jour à Tunis avec des produits frais, sans additifs.",
     categorie: "meals",
     calories: 560,
     proteins: 50,
@@ -113,6 +126,8 @@ export const products: ProductSeed[] = [
   {
     name: "shrimpy",
     title: "Shrimpy - Bowl Crevette & Quinoa",
+    description:
+      "Bowl léger aux crevettes, quinoa et légumes frais, complet sans être lourd. Préparé chaque jour à Tunis avec des produits frais, sans additifs.",
     categorie: "meals",
     calories: 400,
     proteins: 30,
@@ -124,6 +139,8 @@ export const products: ProductSeed[] = [
   {
     name: "tunny",
     title: "Tunny - Sandwich au thon",
+    description:
+      "Sandwich au thon et fromage frais dans un pain brioché complet maison, à emporter partout. Préparé chaque jour à Tunis avec de vrais ingrédients, sans additifs.",
     categorie: "meals",
     calories: 540,
     proteins: 40,
@@ -135,6 +152,8 @@ export const products: ProductSeed[] = [
   {
     name: "gingy shot carotte",
     title: "Gingy Shot - Sunny carotte orange twist",
+    description:
+      "Shot vitaminé carotte, orange et gingembre, pour un coup de boost instantané. Pressé chaque jour à Tunis avec de vrais fruits, sans additifs ni sucres ajoutés.",
     categorie: "shots",
     calories: null,
     proteins: 0,
@@ -146,6 +165,8 @@ export const products: ProductSeed[] = [
   {
     name: "gingy shot lemon",
     title: "Gingy Shot - apple lemon & ginger",
+    description:
+      "Shot pomme, citron et gingembre, vif et piquant pour réveiller l'organisme. Pressé chaque jour à Tunis avec de vrais fruits, sans additifs ni sucres ajoutés.",
     categorie: "shots",
     calories: null,
     proteins: 0,
