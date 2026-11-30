@@ -36,11 +36,9 @@ const buttonVariants = cva(
           "size-7 rounded-[min(var(--radius-md),12px)] in-data-[slot=button-group]:rounded-lg",
         "icon-lg": "size-9",
         // Taille de marque SANS+ (Figma `md/*`) : hauteur 48, px-20, gap-8,
-        // rayon 8 (rounded-md), label 16 SemiBold, icônes 20.
-        // NB : Figma indique aussi py-10 — hors échelle base-4 de DESIGN.md §3
-        // (voir rapport) ; la hauteur fixe h-12 fait foi ici.
+        // rayon 8 (rounded-sm), label 16 SemiBold, icônes 20.
         brand:
-          "h-12 gap-2 rounded-md px-5 text-base font-semibold has-data-[icon=inline-end]:pr-4 has-data-[icon=inline-start]:pl-4 [&_svg:not([class*='size-'])]:size-5",
+          "h-12 gap-2 rounded-sm px-5 text-base font-semibold has-data-[icon=inline-end]:pr-4 has-data-[icon=inline-start]:pl-4 [&_svg:not([class*='size-'])]:size-5",
       },
     },
     defaultVariants: {
