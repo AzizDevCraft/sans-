@@ -23,7 +23,6 @@ export function SiteChrome({ children }: SiteChromeProps) {
   const pathname = usePathname()
   // "/" est actuellement la seule page avec un hero sombre ;
   const hasHero = pathname === "/"
-  // /boutique/<slug> : nav masquée en mobile (page immersive)
 
   const [menuOpen, setMenuOpen] = useState(false)
   // Variante initiale dérivée de la route pour éviter un flash au premier rendu
@@ -75,7 +74,7 @@ export function SiteChrome({ children }: SiteChromeProps) {
   return (
     <div className="group/chrome flex flex-1 flex-col">
       {/* contents : la NavBar sticky garde le flux de SiteChrome comme parent ;
-          masquée en mobile sous une page immersive (`<main data-immersive>`) */}
+          masquée en mobile tant qu'une page visible rend `ImmersiveMarker` */}
       <div className="contents max-md:group-has-data-immersive/chrome:hidden">
         <NavBar
           variant={variant}
