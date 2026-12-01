@@ -12,7 +12,7 @@ function NutritionStat({ tone, value, label }: NutritionStatProps) {
   return (
     <div
       className={cn(
-        "flex min-w-0 max-w-40 flex-1 flex-col justify-center rounded-md px-5 py-3 xl:max-w-50",
+        "flex min-w-0 flex-1 flex-col justify-center rounded-md px-5 py-3 md:max-w-40 xl:max-w-50",
         tone === "alt" ? "bg-card-alt" : "bg-card"
       )}
     >
@@ -41,9 +41,10 @@ export default function NutritionStats({
   className,
 }: NutritionStatsProps) {
   return (
+    // gap-7.5 = 30 px : écart réel Figma mobile (cartes de 160 sur 350)
     <div
       className={cn(
-        "flex w-full justify-between gap-2 md:justify-start xl:gap-4",
+        "flex w-full gap-7.5 md:gap-2 xl:gap-4",
         className
       )}
     >

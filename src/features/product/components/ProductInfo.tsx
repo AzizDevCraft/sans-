@@ -28,7 +28,7 @@ export default function ProductInfo({
         title={product.title}
         variant="page"
       />
-      <div className="flex max-w-87.5 flex-wrap items-center justify-between gap-x-4 gap-y-2 xl:max-w-110">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 md:max-w-87.5 xl:max-w-110">
         <p>
           <span className="text-2xl leading-[1.3] font-semibold text-foreground xl:text-[32px] xl:leading-10">
             {formatDecimal(product.price)}
