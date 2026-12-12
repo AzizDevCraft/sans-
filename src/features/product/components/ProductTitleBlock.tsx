@@ -2,24 +2,22 @@ import type { ProductDetail } from "@/data/product/products"
 
 import { cn } from "@/lib/utils"
 
-import { getCategoryLabel } from "../lib/category-labels"
 import { getSubtitle } from "../lib/subtitle"
 import ProductCategoryChip from "./ProductCategoryChip"
 
 type ProductTitleBlockProps = Pick<
   ProductDetail,
-  "categorySlug" | "name" | "title"
+  "categoryLabel" | "name" | "title"
 > & {
   variant: "page" | "preview"
 }
 
 export default function ProductTitleBlock({
-  categorySlug,
+  categoryLabel,
   name,
   title,
   variant,
 }: ProductTitleBlockProps) {
-  const categoryLabel = getCategoryLabel(categorySlug)
   const isPage = variant === "page"
   const Heading = isPage ? "h1" : "h2"
 
@@ -27,7 +25,7 @@ export default function ProductTitleBlock({
     <div
       className={cn("flex flex-col", isPage ? "gap-1" : "gap-1 md:gap-3 xl:gap-2")}
     >
-      {categoryLabel ? <ProductCategoryChip label={categoryLabel} /> : null}
+      <ProductCategoryChip label={categoryLabel} />
       <Heading
         className={cn(
           "text-foreground",

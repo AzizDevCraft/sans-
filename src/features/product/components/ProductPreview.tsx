@@ -37,7 +37,7 @@ export default function ProductPreview({
       <div className="contents md:flex md:min-w-0 md:flex-1 md:flex-col md:items-center md:justify-center md:gap-6 md:px-4">
         <div className={`flex min-w-0 flex-col gap-3 self-center md:gap-6 ${COLUMN}`}>
           <ProductTitleBlock
-            categorySlug={product.categorySlug}
+            categoryLabel={product.categoryLabel}
             name={product.name}
             title={product.title}
             variant="preview"

@@ -23,7 +23,7 @@ export default function ProductInfo({
   return (
     <div className={cn("flex min-w-0 flex-col gap-8", className)}>
       <ProductTitleBlock
-        categorySlug={product.categorySlug}
+        categoryLabel={product.categoryLabel}
         name={product.name}
         title={product.title}
         variant="page"

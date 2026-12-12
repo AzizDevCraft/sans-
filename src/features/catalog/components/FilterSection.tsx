@@ -37,7 +37,7 @@ export function FilterSection({
           {categories.map((category) => (
             <CategoryFilterPill
               key={category.slug}
-              label={category.name}
+              label={category.label}
               count={category.count}
               active={activeSlug === category.slug}
               onClick={() => onSelectCategory(category.slug)}
