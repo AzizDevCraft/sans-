@@ -29,6 +29,7 @@ const PRODUCT_SELECT = {
 const CATEGORY_WITH_PRODUCTS_SELECT = {
   slug: true,
   name: true,
+  label: true,
   tagline: true,
   product: {
     orderBy: [{ createdAt: "asc" }, { slug: "asc" }],
@@ -52,7 +53,7 @@ export type ShopProduct = Pick<
 
 export type ShopCategory = Pick<
   CategoryWithProductsRow,
-  "slug" | "name" | "tagline"
+  "slug" | "name" | "label" | "tagline"
 > & {
   products: ShopProduct[]
 }
@@ -85,6 +86,7 @@ function toShopCategory(row: CategoryWithProductsRow): ShopCategory {
   return {
     slug: row.slug,
     name: row.name,
+    label: row.label,
     tagline: row.tagline,
     products: row.product.map((product) => toShopProduct(product, row.slug)),
   }

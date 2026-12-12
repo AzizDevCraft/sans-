@@ -30,7 +30,7 @@ const PRODUCT_DETAIL_SELECT = {
   carbsPer100g: true,
   fatPer100g: true,
   fiberPer100g: true,
-  categorie: { select: { slug: true } },
+  categorie: { select: { slug: true, label: true } },
   images: { orderBy: IMAGE_ORDER, select: MEDIA_IMAGE_SELECT },
   ingredient: {
     orderBy: INGREDIENT_ORDER,
@@ -50,7 +50,7 @@ const PRODUCT_PREVIEW_SELECT = {
   unitCount: true,
   calories: true,
   proteins: true,
-  categorie: { select: { slug: true } },
+  categorie: { select: { slug: true, label: true } },
   images: { orderBy: IMAGE_ORDER, take: 1, select: MEDIA_IMAGE_SELECT },
   ingredient: {
     orderBy: INGREDIENT_ORDER,
@@ -89,6 +89,8 @@ export type ProductDetail = Pick<
 > & {
   /** `categorie.slug`. */
   categorySlug: string
+  /** `categorie.label`. */
+  categoryLabel: string
   /** `priceInCount` converti en nombre. */
   price: number
   images: ImageRef[]
@@ -103,6 +105,7 @@ export type ProductPreviewData = Pick<
   "slug" | "name" | "title" | "unitCount" | "calories" | "proteins"
 > & {
   categorySlug: string
+  categoryLabel: string
   price: number
   ingredients: string[]
   image: ImageRef
@@ -145,6 +148,7 @@ function toProductDetail(row: ProductDetailRow): ProductDetail {
     proteins: row.proteins,
     description: row.description,
     categorySlug: row.categorie.slug,
+    categoryLabel: row.categorie.label,
     price: row.priceInCount.toNumber(),
     images: row.images.map(toHomeImage),
     composition: toComposition(row),
@@ -168,6 +172,7 @@ function toProductPreview(row: ProductPreviewRow): ProductPreviewData {
     calories: row.calories,
     proteins: row.proteins,
     categorySlug: row.categorie.slug,
+    categoryLabel: row.categorie.label,
     price: row.priceInCount.toNumber(),
     ingredients: row.ingredient.map((link) => link.ingredient.name),
     image: toHomeImage(cover),
@@ -192,7 +197,7 @@ function toSuggestedProduct(row: SuggestedProductRow): SuggestedProduct {
 
 export async function getProductBySlug(slug: string): Promise<ProductDetail | null> {
   "use cache"
-  cacheTag("products", `products:${slug}`)
+  cacheTag("products", `products:${slug}`, "categories")
 
   const row = await prisma.product.findUnique({
     where: { slug },
@@ -211,7 +216,7 @@ export async function getProductBySlug(slug: string): Promise<ProductDetail | nu
 
 export async function getProductPreview(slug: string): Promise<ProductPreviewData | null> {
   "use cache"
-  cacheTag("products", `products:${slug}`)
+  cacheTag("products", `products:${slug}`, "categories")
 
   const row = await prisma.product.findUnique({
     where: { slug },
