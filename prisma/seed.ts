@@ -30,7 +30,7 @@ async function main() {
   for (const m of media) {
     const row = await prisma.media.upsert ({
       where:  { name: m.name },
-      update: { name: m.name, position: m.position ?? 0 },
+      update: { name: m.name, alt: m.alt, position: m.position ?? 0 },
       create: { url: m.url, name: m.name , alt: m.alt, position: m.position ?? 0 },
       select: { id: true , name: true }
     })
@@ -46,6 +46,7 @@ async function main() {
       throw new Error (`pas d'image qui correspond pour la categorie ${cat.name} !`)
     return {
       name: cat.name,
+      label: cat.label,
       tagline: cat.tagline,
       order: cat.order,
       slug: cat.slug,
@@ -55,7 +56,7 @@ async function main() {
     const row = await prisma.category.upsert({
       where: { slug: c.slug },
       create: c,
-      update: { name: c.name },
+      update: { name: c.name, label: c.label },
       select: { id: true, slug: true },
     })
     categoryIdBySlug.set(row.slug, row.id)

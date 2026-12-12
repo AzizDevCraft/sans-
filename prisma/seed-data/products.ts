@@ -1,5 +1,6 @@
 type CategorySeed = {
   name: "snacks" | "meals" | "shots"
+  label: string
   tagline: string 
   order: number 
   imageName: string 
@@ -23,6 +24,7 @@ type ProductSeed = {
 export const category: CategorySeed[] = [
   {
     name: "snacks",
+    label: "Snacks protéinés",
     tagline: "Energy balls, barres, cookies équilibrés",
     order: 1,
     imageName: "echequier-v2.jpg",
@@ -30,6 +32,7 @@ export const category: CategorySeed[] = [
   },
   {
     name: "meals",
+    label: "Bowls équilibrés",
     tagline: "Repas complets pour le déjeuner",
     order: 2,
     imageName: "bowls-2.jpg",
@@ -37,6 +40,7 @@ export const category: CategorySeed[] = [
   },
   {
     name: "shots",
+    label: "Shot énergisant",
     tagline: "L'énergie naturelle qui vous réveille",
     order: 3,
     imageName: "healthyShot.jpg",
@@ -72,8 +76,8 @@ export const products: ProductSeed[] = [
     slug: "doughies",
   },
   {
-    name: "good mouse",
-    title: "Good Mouse - mousse au chocholat protéiné",
+    name: "good mousse",
+    title: "Good Mousse - mousse au chocholat protéiné",
     description:
       "Mousse au chocolat noir protéinée, légère et onctueuse, pour un dessert gourmand sans excès. Préparée chaque jour à Tunis, sans additifs ni sucres ajoutés.",
     categorie: "snacks",
