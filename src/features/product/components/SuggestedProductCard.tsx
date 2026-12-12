@@ -3,8 +3,7 @@ import Image from "next/image"
 import type { SuggestedProduct } from "@/data/product/products"
 
 import { Button } from "@/components/ui/button"
-
-import { formatPrice } from "../lib/format-price"
+import { formatPrice } from "@/lib/format-price"
 
 // TODO(cart): ajout panier + retrait de la carte (reporté avec le panier)
 export default function SuggestedProductCard({

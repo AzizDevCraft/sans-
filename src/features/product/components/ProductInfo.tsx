@@ -2,9 +2,9 @@ import type { ProductDetail } from "@/data/product/products"
 import type { ReviewSummary } from "@/data/reviews/reviews"
 
 import { formatDecimal } from "@/lib/format-number"
+import { formatPriceUnit } from "@/lib/format-price"
 import { cn } from "@/lib/utils"
 
-import { formatPriceUnit } from "../lib/format-price"
 import NutritionStats from "./NutritionStats"
 import ProductRating from "./ProductRating"
 import ProductTitleBlock from "./ProductTitleBlock"
