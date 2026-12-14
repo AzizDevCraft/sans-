@@ -3,7 +3,7 @@ import { SheetClose, SheetTitle } from "@/components/ui/sheet"
 
 export default function CartHeader() {
   return (
-    <div className="flex w-full items-center justify-between md:bg-background md:p-5 md:shadow-base">
+    <div className="flex w-full items-center justify-between md:bg-background md:p-5 md:shadow-border-line">
       <SheetTitle className="min-w-0 text-[32px] font-medium tracking-figma-m1">
         Panier
       </SheetTitle>
